@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build output (يُبنى على Netlify تلقائياً)
+dist/
+
+# Local / IDE
+.env
+.env.*.local
+.DS_Store
+Thumbs.db
+*.log
+
+# Vite
+.vite/
