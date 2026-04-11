@@ -8,8 +8,13 @@
  * - د2: «إنك عفو كريم تحب العفو فاعف عنه» — حديث مأثور في الاستغفار (رواه الترمذي وغيره).
  */
 /** Default memorial pages (used when no saved state exists yet). */
-const alafasy = (n) =>
-  `https://cdn.islamic.network/quran/audio/128/ar.alafasy/${n}.mp3`;
+/** تلاوة السورة كاملة — مشاري العفاسي، جودة 128 (مسار السور الكامل وليس ملفات آيات مبعثرة). */
+const alafasySurah = (surahNumber) =>
+  `https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/${surahNumber}.mp3`;
+
+/** سورة يوسف (12) — مكتبة MP3Quran: القارئ المسجّل «محمد سايد»، رواية ورش عن نافع (يُعرض في الموقع باسم الشيخ سيد سعيد). */
+const yusufSayedSaeedMp3 =
+  "https://server16.mp3quran.net/m_sayed/Rewayat-Warsh-A-n-Nafi/012.mp3";
 
 export const memorialSeeds = {
   "mohammad-alajami": {
@@ -107,16 +112,21 @@ export const memorialSeeds = {
       },
     ],
     quran: [
-      { id: "s1", title: "سورة الفاتحة", audio: alafasy(1) },
-      { id: "s2", title: "سورة الإخلاص", audio: alafasy(112) },
-      { id: "s3", title: "سورة الفلق", audio: alafasy(113) },
-      { id: "s4", title: "سورة الناس", audio: alafasy(114) },
-      { id: "s5", title: "سورة الكوثر", audio: alafasy(108) },
-      { id: "s6", title: "سورة النصر", audio: alafasy(110) },
-      { id: "s7", title: "سورة العصر", audio: alafasy(103) },
-      { id: "s8", title: "سورة التكاثر", audio: alafasy(102) },
-      { id: "s9", title: "سورة قريش", audio: alafasy(106) },
-      { id: "s10", title: "سورة الماعون", audio: alafasy(107) },
+      { id: "s1", title: "سورة الفاتحة", audio: alafasySurah(1) },
+      { id: "s2", title: "سورة الإخلاص", audio: alafasySurah(112) },
+      { id: "s3", title: "سورة الفلق", audio: alafasySurah(113) },
+      { id: "s4", title: "سورة الناس", audio: alafasySurah(114) },
+      { id: "s5", title: "سورة الكوثر", audio: alafasySurah(108) },
+      { id: "s6", title: "سورة النصر", audio: alafasySurah(110) },
+      { id: "s7", title: "سورة العصر", audio: alafasySurah(103) },
+      { id: "s8", title: "سورة الكهف", audio: alafasySurah(18) },
+      { id: "s9", title: "سورة يس", audio: alafasySurah(36) },
+      {
+        id: "s10",
+        title: "سورة يوسف",
+        reciter: "الشيخ سيد سعيد — رواية ورش عن نافع",
+        audio: yusufSayedSaeedMp3,
+      },
     ],
   },
 };

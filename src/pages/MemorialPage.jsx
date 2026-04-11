@@ -178,7 +178,10 @@ export default function MemorialPage() {
             {data.quran.map((surah) => (
               <article className="card" key={surah.id}>
                 <h3>{surah.title}</h3>
-                <audio controls src={surah.audio} preload="none" />
+                {surah.reciter ? (
+                  <p className="tiny">{surah.reciter}</p>
+                ) : null}
+                <audio controls src={surah.audio} preload="metadata" />
               </article>
             ))}
           </div>
